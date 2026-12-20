@@ -20,7 +20,7 @@ SauceDemo (https://www.saucedemo.com) e-ticaret demo sitesinde giriş, sepet ve 
 
 1. **Giriş (Login):** Kayıtlı kullanıcı bilgileriyle giriş, hatalı giriş
 2. **Sepet:** ürün ekleme, ürün çıkarma, sepeti tamamen boşaltma
-3. **Sipariş Tamamlama(Checkout):** adress bilgisi girişi, siparişi boşaltma
+3. **Sipariş Tamamlama(Checkout):** sipariş formunu doldurup siparişi tamamlama,fatura yazdırma
 4. **Çıkış:** hamburger menüden Long out ile çıkış
 
 ## 4. Kapsam Dışı (Test Edilmeyecekler)
