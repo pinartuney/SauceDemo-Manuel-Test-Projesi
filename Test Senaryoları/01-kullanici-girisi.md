@@ -91,13 +91,13 @@
 
 ## GIRIS-07: standard_user ve geçerli password ile başarılı giriş
 
-**1. Ön Koşul :**
+**1. Ön Koşul :** Kullanıcı https://www.saucedemo.com/ sitesine ulaşmış.<br>
 <br>
-**2. Testin Adımları :**
+**2. Testin Adımları :** <br>1. Username alanına "standard_user" yazın.<br>2. Password alanına "secret_sauce" yazın.<br>3. Login butonuna tıklayın.<br>
 <br>
-**3. Testin Verisi :**
+**3. Testin Verisi :** Username: standard_user  , password: secret_sauce
 <br>
-**4. Beklenen Sonuç :**
+**4. Beklenen Sonuç :** Sisteme giriş yapılır ve ana sayfa(Products sayfası) açılır.
 <br>
 **5. Gerçekleşen Sonuç :**
 <br>
@@ -107,15 +107,15 @@
 
 ## GIRIS-08: locked_out_user ve geçerli password ile girişin engellenmesi
 
-**1. Ön Koşul :**
+**1. Ön Koşul :** Kullanıcı https://www.saucedemo.com/ sitesine ulaşmış.<br>
 <br>
-**2. Testin Adımları:**
+**2. Testin Adımları:** <br>1. Username alanına "locked_out_user" yazın.<br>2. Password alanına "secret_sauce" yazın.<br>3. Login butonuna tıklayın.<br>
 <br>
-**3. Testin Verisi :**
+**3. Testin Verisi :**  Username: locked_out_user , Password: secret_sauce 
 <br>
-**4. Beklenen Sonuç:**
+**4. Beklenen Sonuç:** Sisteme giriş yapmaz, bu kullanıcının artık geçersiz olduğunu söyleyen bir uyarı mesajı verir.<br>
 <br>
-**5. Gerçekleşen Sonuç :**
+**5. Gerçekleşen Sonuç :** 
 <br>
 **6. Durum :**
 
@@ -139,7 +139,7 @@
 
 ## GIRIS-10: performance_glitch_user ve geçerli password ile başarılı giriş
 
-**1. Ön Koşul :**
+**1. Ön Koşul :** K
 <br>
 **2. Testin Adımları:**
 <br>
