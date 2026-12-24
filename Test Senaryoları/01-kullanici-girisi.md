@@ -124,13 +124,13 @@
 
 ## GIRIS-09: problem_user ve geçerli password ile başarılı giriş
 
-**1. Ön Koşul :**
+**1. Ön Koşul :** Kullanıcı https://www.saucedemo.com/ sitesine ulaşmış.<br>
 <br>
-**2. Testin Adımları:**
+**2. Testin Adımları:**<br> 1. Username alanına "problem_user yazın.<br>2. Password alanına "secret_sauce" yazın.<br>3. Login butonuna tıklayın.<br>
 <br>
-**3. Testin Verisi:**
+**3. Testin Verisi:** Kullanıcı adı: problem_user   ,  Password: secret_sauce<br>
 <br>
-**4. Beklenen Sonuç:**
+**4. Beklenen Sonuç:** Kullanıcı sisteme giriş yapar, "Product" ana sayfası açılır.
 <br>
 **5. Gerçkeleşen Sonuç:**
 <br>
@@ -139,13 +139,13 @@
 
 ## GIRIS-10: performance_glitch_user ve geçerli password ile başarılı giriş
 
-**1. Ön Koşul :** K
+**1. Ön Koşul :** Kullanıcı https://www.saucedemo.com/ sitesine ulaşmış.<br>
 <br>
-**2. Testin Adımları:**
+**2. Testin Adımları:** <br> 1. Username alanına "performance_glitch_user" yazın.<br>2. Password alanına "secret_sauce" yazın.<br>3. Login butonuna tıklayın.<br>
 <br>
-**3. Testin Verisi:**
+**3. Testin Verisi:** Username: performance_glitch_user , Password: secret_sauce
 <br>
-**4. Beklenen Sonuç:**
+**4. Beklenen Sonuç:** Kullanıcı sisteme giriş yapar, "Product" ana sayfası açılır.
 <br>
 **5. Gerçekleşen Sonuç:**
 <br>
@@ -155,13 +155,13 @@
 
 ## GIRIS-11: error_user ve geçerli password ile başarılı giriş
 
-**1. Ön Koşul :**
+**1. Ön Koşul :** Kullanıcı https://www.saucedemo.com/ sitesine ulaşmış.<br>
 <br>
-**2. Testin Adımları:**
+**2. Testin Adımları:** <br> 1. Username alanına "error_user" yazın.<br>2. Password alanına "secret_sauce" yazın.<br>3. Login butonuna tıklayın.<br>
 <br>
-**3. Testin Verisi:**
+**3. Testin Verisi:** Username: error_user , Password: secret_sauce
 <br>
-**4. Beklenen Sonuç:**
+**4. Beklenen Sonuç:** Kullanıcı sisteme giriş yapar, "Product" ana sayfası açılır.
 <br>
 **5. Gerçekleşen Sonuç:**
 <br>
@@ -170,13 +170,13 @@
 
 ## GIRIS-12: visual_user ve geçerli password ile başarılı giriş
 
-**1. Ön Koşul :**
+**1. Ön Koşul :** Kullanıcı https://www.saucedemo.com/ sitesine ulaşmış.<br>
 <br>
-**2. Testin Adımmları:**
+**2. Testin Adımmları:** 1. Username alanına "visual_user" yazın.<br>2. Password alanına "secret_sauce" yazın.<br>3. Login butonuna tıklayın.<br>
 <br>
-**3. Testin Verisi:**
+**3. Testin Verisi:** Username: visual_user , Password: secret_sauce
 <br>
-**4. Beklenen Sonuç:**
+**4. Beklenen Sonuç:** Kullanıcı sisteme giriş yapar, "Product" ana sayfası açılır.
 <br>
 **5. Gerçekleşen Sonuç:**
 <br>
