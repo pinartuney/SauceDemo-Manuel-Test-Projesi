@@ -1,3 +1,3 @@
 # SauceDemo-Manuel-Test-Projesi
 
- Proje: https://www.saucedemo.com/ sitesinin manuel testi,<br> Proje durumu: Devam ediyor,<br> Proje dili: Türkçe,<br>  İşletim sistemi: Windows,<br> Tarayıcı: Chrome() & Firefox()
+ Proje: https://www.saucedemo.com/ sitesinin manuel testi,<br> Proje durumu: Devam ediyor,<br> Proje dili: Türkçe,<br>  İşletim sistemi: Windows,<br> Tarayıcı: Chrome(158.0.8127.37(64 bit)) & Firefox() & Microsoft Edge()
